@@ -164,7 +164,7 @@ apiFiles:
   extraAnnotations: {}
   extraLabels: {}
   image:
-    tag: v2026.5.2
+    tag: v2026.12.4
   ingress:
     enabled: true
     host: ""
