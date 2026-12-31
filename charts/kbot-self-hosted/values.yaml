@@ -22,7 +22,7 @@ apiAuthAntivirus:
   extraAnnotations: {}
   extraLabels: {}
   image:
-    tag: v2026.5.1
+    tag: v2026.12.3
   ingress:
     enabled: true
     hostname: ""
